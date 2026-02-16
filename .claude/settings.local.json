@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-expo-app@latest . --template tabs)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx expo start:*)",
+      "Bash(eas whoami:*)",
+      "Bash(eas build:configure:*)",
+      "Bash(eas build:*)"
+    ]
+  }
+}
